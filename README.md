@@ -57,7 +57,7 @@ The system produces an enhanced version of the uploaded underwater image with im
 - Real-time underwater video enhancement.
 
 ## 👨‍💻 Author
-GitHub: guria7794-lang
+GitHub: sumitsaha01
 
 ---
 **Project:** Underwater Image Enhancement and Restoration System
